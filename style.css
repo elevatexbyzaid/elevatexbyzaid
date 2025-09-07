@@ -1,0 +1,166 @@
+/* --- General Body Styling --- */
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #121212; /* Dark background for a modern feel */
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        /* --- Main Bio Container --- */
+        .bio-container {
+            text-align: center;
+            max-width: 600px;
+            width: 100%;
+            padding: 40px;
+            background: #1e1e1e;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* --- Title: ElevateX By Zaid--- */
+        .title {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            background: linear-gradient(45deg, #ff00cc, #3333ff); /* Vibrant Pink to Blue Gradient */
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            color: transparent;
+        }
+
+        /* --- Subtitle: ElevateX By Zaid (EXZ) — Level up your skills, tools, and mindset. Premium resources to help you grow smarter every day. --- */
+        .subtitle {
+            font-size: 1.2rem;
+            font-weight: 400;
+            color: #FFD700; /* Professional Yellow/Gold Color */
+            margin-top: 0;
+            margin-bottom: 2rem;
+            letter-spacing: 1px;
+        }
+
+        /* --- Profile Image --- */
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%; /* Makes the image circular */
+            border: 5px solid #3333ff; /* Blue stroke matching the title gradient */
+            object-fit: cover;
+            margin-bottom: 1rem;
+            box-shadow: 0 0 25px rgba(51, 51, 255, 0.5);
+            transition: transform 0.3s ease;
+        }
+        .profile-pic:hover {
+            transform: scale(1.05);
+        }
+
+        /* --- Quote Line --- */
+        .quote {
+            font-weight: 700;
+            font-size: 1.1rem;
+            margin-top: 1.5rem;
+            margin-bottom: 2.5rem;
+            color: #cccccc;
+        }
+
+        /* --- "Follow Me" Highlight Box Title --- */
+        .section-title {
+            display: inline-block;
+            padding: 0.5rem 1.5rem;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 700;
+            margin-bottom: 2rem;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        /* --- Social Links Container --- */
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        /* --- Social Media Buttons - General Style --- */
+        .social-btn {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%; /* Fully rounded buttons */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+            color: #ffffff;
+            font-size: 1.6rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            /* Loading Animation */
+            animation: pulse 2s infinite cubic-bezier(0.66, 0, 0, 1);
+        }
+
+        /* --- Button Hover Effect --- */
+        .social-btn:hover {
+            transform: translateY(-5px) scale(1.1);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+            animation-play-state: paused; /* Pause animation on hover for a better experience */
+        }
+
+        /* --- Specific Button Colors --- */
+        .tiktok { 
+            background-color: #000000;
+            border: 2px solid #fff; /* White border to make the black button stand out */
+        }
+        .facebook { background-color: #1877F2; }
+        .whatsapp { background-color: #25D366; }
+        .instagram {
+            background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%,#d6249f 60%,#285AEB 90%);
+        }
+
+        /* Staggering the animation for a more dynamic loading feel */
+        .social-btn.facebook { animation-delay: 0.2s; }
+        .social-btn.instagram { animation-delay: 0.4s; }
+        .social-btn.whatsapp { animation-delay: 0.6s; }
+
+        /* --- Pulse Loading Animation Keyframes --- */
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+                box-shadow: none;
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+
+        /* --- Responsive adjustments for smaller screens (e.g., mobile phones) --- */
+        @media (max-width: 480px) {
+            .bio-container {
+                padding: 25px;
+            }
+            .title {
+                font-size: 2.5rem;
+            }
+            .subtitle {
+                font-size: 1rem;
+            }
+            .profile-pic {
+                width: 120px;
+                height: 120px;
+            }
+            .social-links {
+                gap: 15px;
+            }
+            .social-btn {
+                width: 50px;
+                height: 50px;
+                font-size: 1.4rem;
+            }
+        }
